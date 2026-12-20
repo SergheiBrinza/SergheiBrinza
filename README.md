@@ -19,7 +19,7 @@ Parts: [scar-survival](https://github.com/SergheiBrinza/scar-survival) · [exter
 
 ### [A map of 173 traits](https://github.com/SergheiBrinza/ai-evolution) · which parts of the human evolutionary heritage already work in AI, and which AI does not need
 For 132 of 161 traits with a function, it works at least partly in deployed systems (82%). The usual answer to "is it needed?" is "needed, but differently".
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25134884-blue)](https://doi.org/10.5281/zenodo.25134884)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25134883-blue)](https://doi.org/10.5281/zenodo.25134883)
 
 ### [Human cell types with the oldest and youngest marker genes](https://github.com/SergheiBrinza/cell-types-gene-age) · evolutionary gene age across 142 cell types of Tabula Sapiens
 Kidney epithelium, multiciliated cells, erythroid cells and hepatocytes rely on the oldest marker genes; lymphoid cells, barrier epithelium and endothelium on the youngest.
