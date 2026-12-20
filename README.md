@@ -27,7 +27,7 @@ Kidney epithelium, multiciliated cells, erythroid cells and hepatocytes rely on 
 
 ### [Deception as a Shortcut](https://github.com/SergheiBrinza/deception-as-a-shortcut) · an economy hypothesis assessed against evidence from animals, humans and artificial agents
 Deception as an attempt to solve a task by a simpler route: four predictions checked against the evolution of deception, the psychology of human lying and experiments on artificial agents.
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25430777-blue)](https://doi.org/10.5281/zenodo.25430777)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25430776-blue)](https://doi.org/10.5281/zenodo.25430776)
 
 <sub>These papers form the series *AI and Humans: A Comparison of Development and Evolution*.</sub>
 
