@@ -21,6 +21,16 @@ Parts: [scar-survival](https://github.com/SergheiBrinza/scar-survival) · [exter
 For 132 of 161 traits with a function, it works at least partly in deployed systems (82%). The usual answer to "is it needed?" is "needed, but differently".
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25134884-blue)](https://doi.org/10.5281/zenodo.25134884)
 
+### [Human cell types with the oldest and youngest marker genes](https://github.com/SergheiBrinza/cell-types-gene-age) · evolutionary gene age across 142 cell types of Tabula Sapiens
+Kidney epithelium, multiciliated cells, erythroid cells and hepatocytes rely on the oldest marker genes; lymphoid cells, barrier epithelium and endothelium on the youngest.
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25285660-blue)](https://doi.org/10.5281/zenodo.25285660)
+
+### [Deception as a Shortcut](https://github.com/SergheiBrinza/deception-as-a-shortcut) · an economy hypothesis assessed against evidence from animals, humans and artificial agents
+Deception as an attempt to solve a task by a simpler route: four predictions checked against the evolution of deception, the psychology of human lying and experiments on artificial agents.
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25430777-blue)](https://doi.org/10.5281/zenodo.25430777)
+
+<sub>These papers form the series *AI and Humans: A Comparison of Development and Evolution*.</sub>
+
 ## Quantum Co-Processor program
 
 Small quantum routines behind classical interfaces inside LLM pipelines. Research prototypes on simulators, QVerify also on real IBM hardware; **no quantum advantage is claimed**.
