@@ -14,7 +14,7 @@ Independent researcher and AI engineer. I study where a language model's criteri
 
 ### [The Second Loop](https://github.com/SergheiBrinza/the-second-loop) · durable correction of memorized errors in frozen LLMs
 A per-fact notebook with contrastive decoding turns 0/14 into 14/14 on a frozen Qwen2.5-3B and holds across ten full reloads. One plausible lie halves survival to 50%; a same-family verifier caps at 64.3%, exactly its own accuracy; live Wikipedia with targeted retrieval restores 92.9%.
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21845022-1b3a6b)](https://doi.org/10.5281/zenodo.21845022)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21845021-1b3a6b)](https://doi.org/10.5281/zenodo.21845021)
 Parts: [scar-survival](https://github.com/SergheiBrinza/scar-survival) · [external-grounding](https://github.com/SergheiBrinza/external-grounding) · [thin-channel](https://github.com/SergheiBrinza/thin-channel)
 
 ### [A map of 173 traits](https://github.com/SergheiBrinza/ai-evolution) · which parts of the human evolutionary heritage already work in AI, and which AI does not need
